@@ -61,14 +61,10 @@ export function ForecastPanel({
 
     return (
         <Paper
-            elevation={3}
+            elevation={0}
             sx={{
-                position: 'absolute',
-                left: 16,
-                right: 16,
-                bottom: 32,
-                maxWidth: 560,
-                mx: 'auto',
+                borderTop: 1,
+                borderColor: 'divider',
                 p: 2,
             }}
         >
@@ -154,9 +150,9 @@ function Legend() {
                         width: 12,
                         height: 12,
                         borderRadius: '50%',
-                        bgcolor: colors.laneYellow,
+                        bgcolor: colors.primary,
                         border: 2,
-                        borderColor: colors.asphalt,
+                        borderColor: colors.background,
                     }}
                 />
                 <Typography variant="caption">Truck at this hour</Typography>

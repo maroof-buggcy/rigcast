@@ -32,7 +32,13 @@ export function RouteList({
 
     return (
         <Stack spacing={1.5} component="section" aria-label="Routes">
-            <Typography variant="h2">Routes</Typography>
+            <Typography
+                variant="overline"
+                component="h2"
+                color="text.secondary"
+            >
+                03 / ROUTE COMPARISON
+            </Typography>
             {!anyRouteAdvised && (
                 <Alert severity="warning">
                     Every route has a stretch where trucks shouldn't travel. Try
