@@ -150,7 +150,7 @@ export function TripForm({ isLoading, error, onSubmit }: TripFormProps) {
                 size="large"
                 loading={isLoading}
             >
-                Plan routes
+                Find truck routes
             </Button>
         </Stack>
     );
